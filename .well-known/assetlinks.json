@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.assadullahmohd51_art.twa",
+      "sha256_cert_fingerprints": [
+        "0D:05:72:FA:66:96:2B:D7:F9:27:82:C4:FE:8E:EE:B0:15:B8:29:EB:D2:0F:BA:A8:6B:7E:E5:EB:5C:80:49:F0"
+      ]
+    }
+  }
+]
